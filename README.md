@@ -1,4 +1,4 @@
-# DigiCow Adoption Prediction Challenge
+# DigiCow Adoption Prediction 
 
 ## Project Overview
 
